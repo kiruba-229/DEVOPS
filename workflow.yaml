@@ -1,0 +1,307 @@
+# GUVI × Kongu Engineering College Partnership Workflow
+# This YAML file describes the complete workflow and structure of the website
+
+name: GUVI x KEC Partnership Website
+description: Future-Ready Tech Education Partnership Workflow
+version: "1.0"
+created_date: "2026-02-09"
+
+# Project Overview
+project:
+  title: "GUVI × Kongu Engineering College - Innovation Partnership"
+  partners:
+    - name: GUVI
+      description: "India's premier vernacular EdTech platform"
+      founded_by: ["IIT-M alumni", "IIM-A alumni"]
+      mission: "Democratize education and make quality tech learning accessible"
+    - name: Kongu Engineering College
+      location: "Perundurai, Erode, Tamil Nadu"
+      mission: "Shape future engineers and leaders with tech advancement"
+  
+  mission: "Empower KEC Students with Industry-Leading Skills"
+
+# Navigation Structure
+navigation:
+  items:
+    - name: "Home"
+      id: "home"
+      description: "Hero section with partnership introduction"
+    - name: "About"
+      id: "about"
+      description: "Information about GUVI and KEC"
+    - name: "Programs"
+      id: "programs"
+      description: "Available courses and programs"
+    - name: "Features"
+      id: "features"
+      description: "Why choose GUVI × KEC"
+    - name: "Contact"
+      id: "contact"
+      description: "Get in touch with the partnership team"
+
+# Statistics & Metrics
+statistics:
+  - metric: "Students Trained"
+    value: 5000
+    unit: "+"
+  - metric: "Expert Mentors"
+    value: 100
+    unit: "+"
+  - metric: "Industry Courses"
+    value: 50
+    unit: "+"
+  - metric: "Placement Rate"
+    value: 95
+    unit: "%"
+
+# Programs Offered
+programs:
+  - name: "Full Stack Development"
+    badge: "POPULAR"
+    description: "Master MERN/MEAN stack with hands-on projects"
+    skills:
+      - "Frontend Development"
+      - "Backend Development"
+      - "Database Design"
+      - "Production Deployment"
+  
+  - name: "Data Science & AI"
+    badge: "TRENDING"
+    description: "Learn Python, Machine Learning, Deep Learning, and AI"
+    skills:
+      - "Python Programming"
+      - "Machine Learning"
+      - "Deep Learning"
+      - "Data Analysis"
+  
+  - name: "Cloud & DevOps"
+    badge: "HIGH DEMAND"
+    description: "Get certified in AWS, Azure, Docker, Kubernetes, and DevOps"
+    skills:
+      - "AWS Cloud Services"
+      - "Azure Platform"
+      - "Docker Containerization"
+      - "Kubernetes Orchestration"
+  
+  - name: "Cybersecurity"
+    badge: "ESSENTIAL"
+    description: "Understand ethical hacking, network security, and digital asset protection"
+    skills:
+      - "Ethical Hacking"
+      - "Network Security"
+      - "Threat Detection"
+      - "Digital Asset Protection"
+  
+  - name: "Blockchain Development"
+    badge: "NEW"
+    description: "Build decentralized applications and smart contracts"
+    skills:
+      - "Smart Contracts"
+      - "Decentralized Apps"
+      - "Web3 Technologies"
+      - "Blockchain Architecture"
+  
+  - name: "Python Programming"
+    badge: "CORE"
+    description: "From basics to advanced Python mastery"
+    skills:
+      - "Python Fundamentals"
+      - "Object-Oriented Programming"
+      - "Advanced Python"
+      - "Data Structures"
+
+# Key Features & Benefits
+features:
+  - category: "Expert-Led Learning"
+    icon: "💡"
+    benefits:
+      - "Live interactive sessions with industry experts"
+      - "Real-time doubt resolution and mentorship"
+      - "Personalized feedback on projects"
+      - "Industry best practices and case studies"
+      - "Networking with tech professionals"
+  
+  - category: "Hands-On Projects"
+    icon: "🎯"
+    benefits:
+      - "Build portfolio-worthy applications"
+      - "Work on real company problem statements"
+      - "Collaborative team projects"
+      - "GitHub integration and code reviews"
+      - "Deploy to cloud platforms"
+  
+  - category: "Industry Certifications"
+    icon: "🏆"
+    benefits:
+      - "Globally recognized certificates"
+      - "LinkedIn profile enhancement"
+      - "Skill badges and achievements"
+      - "Completion certificates for all courses"
+      - "Verified digital credentials"
+  
+  - category: "Career Acceleration"
+    icon: "🚀"
+    benefits:
+      - "Dedicated placement assistance team"
+      - "Mock interviews and resume workshops"
+      - "Direct company referrals and connections"
+      - "Soft skills and communication training"
+      - "Alumni network of 100,000+ members"
+
+# Learning Journey - 4 Step Workflow
+learning_journey:
+  description: "The complete student learning journey from enrollment to career launch"
+  steps:
+    - step_number: 1
+      title: "Enroll & Onboard"
+      description: "Choose your course, get access to learning platform, meet your mentors and batch mates"
+      activities:
+        - "Course selection"
+        - "Platform access setup"
+        - "Orientation session"
+        - "Mentor introduction"
+        - "Batch formation"
+      duration: "1 week"
+    
+    - step_number: 2
+      title: "Learn & Practice"
+      description: "Attend live classes, complete assignments, work on mini-projects, and get continuous feedback"
+      activities:
+        - "Live interactive classes"
+        - "Assignment completion"
+        - "Mini-project development"
+        - "Instructor feedback"
+        - "Peer collaboration"
+      duration: "8-12 weeks"
+    
+    - step_number: 3
+      title: "Build & Deploy"
+      description: "Create capstone projects, deploy to production, build your portfolio, and showcase work"
+      activities:
+        - "Capstone project development"
+        - "Production deployment"
+        - "Portfolio building"
+        - "Code reviews"
+        - "Project presentation"
+      duration: "4-6 weeks"
+    
+    - step_number: 4
+      title: "Launch Career"
+      description: "Get placement support, attend company drives, receive offer letters, and begin career"
+      activities:
+        - "Placement assistance"
+        - "Company drives and interviews"
+        - "Offer negotiation support"
+        - "Onboarding guidance"
+        - "Alumni connection"
+      duration: "2-4 weeks"
+
+# Contact Information
+contact:
+  email: "partnership@guvi.in"
+  phone: "+91 98765 43210"
+  location: "Perundurai, Erode, Tamil Nadu"
+  action_buttons:
+    - label: "Apply Now"
+      type: "primary"
+    - label: "Download Brochure"
+      type: "secondary"
+
+# Design System
+design:
+  colors:
+    primary: "#00d4ff"          # Cyan
+    secondary: "#ff006e"        # Pink
+    accent: "#ffbe0b"           # Yellow
+    dark: "#0a0e27"             # Dark background
+    light: "#f0f4f8"            # Light text
+    purple: "#8338ec"           # Purple accent
+    green: "#06ffa5"            # Green accent
+  
+  typography:
+    headings: "Orbitron"        # Display font
+    body: "Poppins"             # Body font
+  
+  animations:
+    - name: "fadeInUp"
+      duration: "1s"
+      direction: "vertical"
+    - name: "float"
+      duration: "20s"
+      type: "looping"
+    - name: "pulse"
+      duration: "2s"
+      type: "looping"
+    - name: "bounce"
+      duration: "2s"
+      type: "looping"
+
+# Footer
+footer:
+  logo: "GUVI × KEC"
+  tagline: "Building Tomorrow's Tech Leaders Today"
+  copyright: "© 2026 GUVI × Kongu Engineering College. All rights reserved."
+  social_links:
+    - platform: "Facebook"
+      icon: "📘"
+    - platform: "Twitter"
+      icon: "🐦"
+    - platform: "LinkedIn"
+      icon: "💼"
+    - platform: "Instagram"
+      icon: "📸"
+
+# Technical Implementation
+implementation:
+  technologies:
+    - "HTML5"
+    - "CSS3"
+    - "JavaScript (Vanilla)"
+    - "Intersection Observer API"
+    - "CSS Animations"
+  
+  features:
+    - name: "Responsive Design"
+      description: "Mobile-first approach with breakpoints for all devices"
+    
+    - name: "Smooth Scrolling"
+      description: "Smooth scroll navigation between sections"
+    
+    - name: "Animated Counters"
+      description: "Statistics counters animate on section visibility"
+    
+    - name: "Intersection Observer"
+      description: "Lazy-load animations as sections enter viewport"
+    
+    - name: "Mobile Menu"
+      description: "Hamburger menu for responsive navigation"
+    
+    - name: "Particle Background"
+      description: "Dynamic particle animation in background"
+
+# Deployment & Operations
+operations:
+  deployment:
+    platform: "Static Website Hosting"
+    requirements:
+      - "Web server (nginx, Apache, or similar)"
+      - "HTTPS certificate"
+      - "CDN for asset distribution"
+  
+  monitoring:
+    - "Page load performance"
+    - "User engagement metrics"
+    - "Form submission tracking"
+    - "Conversion rates"
+
+# Future Enhancements
+enhancements:
+  planned:
+    - "Student testimonial videos"
+    - "Interactive course preview"
+    - "Live chat support"
+    - "Course enrollment form"
+    - "Payment integration"
+    - "Dashboard for enrolled students"
+    - "Mobile app development"
+    - "Multilingual support"
